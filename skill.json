@@ -1,0 +1,32 @@
+{
+  "name": "decision-black-belt",
+  "version": "1.0.0",
+  "displayName": "决策黑带·解结",
+  "displayNameEn": "Decision Black Belt",
+  "description": "专治「非A即B」的思维锁死。当用户面临二选一困境时，通过苏格拉底式提问和创造性思维算法，自动生成5-8个备选方案，并输出完整决策记录文档。",
+  "descriptionEn": "Escape the binary choice trap. Uses Socratic questioning and creative thinking algorithms to generate 5-8 alternative solutions when users face A-or-B dilemmas, outputting complete decision documentation.",
+  "category": "productivity",
+  "tags": ["decision-making", "problem-solving", "critical-thinking", "strategy", "productivity"],
+  "author": {
+    "name": "YilinAI User"
+  },
+  "repository": "",
+  "homepage": "",
+  "license": "MIT",
+  "entryPoint": "skill.md",
+  "language": "zh-CN",
+  "flowType": "skill",
+  "icon": "icon.png",
+  "features": [
+    "苏格拉底式提问挖掘真实目标",
+    "自动生成5-8个创造性备选方案",
+    "方案对比矩阵与帕累托最优分析",
+    "完整Markdown决策文档输出"
+  ],
+  "scenarios": [
+    "职业发展选择困境",
+    "商业投资决策分析",
+    "个人生活重大抉择"
+  ],
+  "settings": {}
+}
